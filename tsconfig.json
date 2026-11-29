@@ -1,0 +1,1 @@
+{"compilerOptions": {"declaration": false, "module": "NodeNext", "moduleResolution": "NodeNext", "noUncheckedIndexedAccess": false, "rootDir": ".", "skipLibCheck": true, "sourceMap": false, "strict": true, "target": "ES2022", "allowImportingTsExtensions": true, "noEmit": true}, "include": ["src", "main.ts", "test"]}

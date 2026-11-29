@@ -1,0 +1,1 @@
+{"devDependencies":{"@types/node":"^26.6.11","typescript":"^5.9.0"},"main":"main.ts","name":"rubiks-cube-solver-01-run-20261129","private":true,"scripts":{"build":"tsc -p tsconfig.json","grade":"node dist/main.js --grade-local","test":"node test/run-tests.mjs"},"type":"module","version":"0.1.0"}
